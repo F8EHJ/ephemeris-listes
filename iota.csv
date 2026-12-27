@@ -1,0 +1,1183 @@
+# Liste IOTA pour Ephemeris
+# edition: 2026-12-27
+# source: https://www.iota-world.org (groups.json, dxcc_matches_one_iota.json)
+# dxcc : pays possibles ; auto : pays dont c'est le seul IOTA, rempli tout seul a la saisie ; latitude, longitude : centre du groupe
+iota;nom;dxcc;auto;latitude;longitude
+AF-001;Agalega Islands;4;;-10.38;56.63
+AF-002;Amsterdam - St Paul Islands;10;10;-38.38;77.50
+AF-003;Ascension Island;205;205;-7.88;-14.38
+AF-004;Canary Islands;29;29;28.50;-15.75
+AF-005;Leeward Islands -aka Sotavento-;409;;15.13;-24.00
+AF-006;Diego Garcia Island;33;;-7.38;72.50
+AF-007;Comoro Islands;411;411;-11.88;43.88
+AF-008;Crozet Islands;41;41;-46.25;51.25
+AF-009;Europa Island;124;;-22.38;40.38
+AF-010;Bioco -aka Fernando Poo- Island;49;;3.50;8.63
+AF-011;Glorioso Islands;99;99;-11.50;47.25
+AF-012;Juan de Nova Island;124;;-17.00;42.75
+AF-013;Madagascar;438;;-18.88;47.00
+AF-014;Madeira Archipelago;256;;32.91;-16.75
+AF-015;Saint Brandon Islands;4;;-16.50;59.50
+AF-016;Reunion Island;453;453;-21.13;55.50
+AF-017;Rodrigues Island;207;207;-19.75;63.41
+AF-018;Pantelleria Island;248;;36.78;11.99
+AF-019;Pelagie Islands;248;;35.67;12.59
+AF-020;Bijagos Archipelago;109;;11.25;-16.13
+AF-021;Prince Edward and Marion Islands;201;201;-46.75;37.79
+AF-022;St Helena Island;250;250;-15.95;-5.71
+AF-023;Sao Tome Island;219;;0.21;6.63
+AF-024;Inner Islands;379;;-4.75;56.00
+AF-025;Aldabra Islands;379;;-9.63;46.50
+AF-026;Cosmoledo Islands;379;;-9.88;47.50
+AF-027;Mayotte Island;169;169;-12.88;45.13
+AF-028;Socotra -Suqutra-;492;;12.50;53.29
+AF-029;Tristan da Cunha Islands;274;;-37.29;-12.50
+AF-030;Gough Island;274;;-40.50;-10.00
+AF-031;Tromelin Island;276;276;-15.84;54.41
+AF-032;Zanzibar Island;470;;-6.33;39.54
+AF-033;Amirante Islands;379;;-6.00;53.50
+AF-035;Farquhar Islands;379,55;;-9.50;51.25
+AF-036;Chafarinas Islands;32;;35.17;-2.42
+AF-037;Northern-Western Province group;458;;8.57;-13.21
+AF-038;Dahlak Archipelago;51;;16.10;40.13
+AF-039;Annobon Island;195;195;-1.41;5.61
+AF-040;Coast Province North group;430;;-2.40;40.86
+AF-041;Egmont group;33;;-6.38;71.46
+AF-042;Alboran Island;32;;35.95;-3.07
+AF-043;Estuaire Province group;420;;0.38;9.47
+AF-044;Principe Island;219;;1.63;7.42
+AF-045;Senegal North group;456;;14.82;-17.04
+AF-046;Desertas Islands;256;;32.45;-16.45
+AF-047;Selvagens Islands;256;;30.13;-15.96
+AF-048;Kerguelen Islands;131;131;-49.25;69.63
+AF-049;Mauritius Island;165;165;-20.16;57.63
+AF-050;Dakhlet Nouadhibou - Inchiri Region group;444;;20.10;-16.73
+AF-051;Guinee-Maritime Province South group;107;;9.46;-13.66
+AF-052;Indian Ocean Coast South group;232;;-0.48;42.58
+AF-053;Gulf of Tadjoura group;382;;11.72;42.98
+AF-054;Mafia Island;470;;-7.83;39.79
+AF-056;Southern Province group;458;;7.58;-12.32
+AF-057;Madagascar-s Coastal Islands West;438;;-18.88;46.13
+AF-058;Salomon group;33;;-5.50;72.08
+AF-059;Strait of Mandab group;382;;12.36;43.31
+AF-060;The Gambia group;422;;13.32;-16.77
+AF-061;Cabo Delgado District group;181;;-12.02;40.63
+AF-062;Suakin Archipelago;466;;18.84;38.17
+AF-063;Pemba Island;470;;-5.17;39.79
+AF-064;Western Cape Province South West group;462;;-33.96;18.94
+AF-065;Safi - Essaouira - Agadir Region group;446;;31.40;-9.50
+AF-066;Gaza - Maputo District group;181;;-25.83;33.58
+AF-067;Coast Province South group;430;;-3.90;39.69
+AF-068;Western Sahara South group;302,446;;22.94;-16.04
+AF-069;Alhucemas Island;32;;35.22;-3.90
+AF-070;Karas Region group;464,462,488,493;;-26.80;15.57
+AF-072;Inhambane District group;181;;-22.91;35.13
+AF-073;Sfax Region group;474;;34.55;10.75
+AF-074;Lindi - Mtwara Region group;470;;-9.41;39.91
+AF-075;Dar Es Salaam - Pwani Region group;470;;-7.17;39.18
+AF-076;Bayelsa - Rivers - Akwa Ibom etc States group;450;;4.69;6.97
+AF-077;Western Cape Province South group;462;;-34.46;21.79
+AF-078;Senegal South group;456;;12.70;-16.77
+AF-079;Eastern Cape Province group;462;;-32.73;26.91
+AF-080;Red Sea Coast North group;51;;16.44;39.63
+AF-081;Red Sea Coast South group;51;;13.80;41.90
+AF-082;Rio Muni Province group;49;;1.60;9.50
+AF-083;Gabes - Medenine Region group;474;;33.63;10.75
+AF-084;Ghana group;424;;5.38;-0.94
+AF-085;Western Cape Province North West group;462;;-32.09;18.05
+AF-086;Windward Islands -aka Barlavento-;409;;16.63;-24.00
+AF-087;Tanga Region group;470;;-5.34;39.02
+AF-088;Nampula District group;181;;-15.18;40.02
+AF-089;Ogooue-Maritime Province group;420;;-1.54;9.30
+AF-090;Madagascar-s Coastal Islands East;438;;-18.88;48.09
+AF-091;Jendouba - Bizerte - Tunis - Nabeul Region group;474;;37.00;10.09
+AF-092;Sousse - Monastir - Mahdia Region group;474;;35.68;11.00
+AF-093;Guinea-Bissau Coastal Region group;109;;11.58;-15.88
+AF-094;Mediterranean Sea Coast West group;400;;35.79;-0.30
+AF-095;Cameroon group;406;;3.55;9.25
+AF-096;Guinee-Maritime Province North group;107;;10.35;-14.41
+AF-097;Mediterranean Sea Coast Centre group;400;;36.75;3.51
+AF-098;Sofala District group;181;;-19.91;35.50
+AF-099;Matruh Region group;478;;31.29;27.42
+AF-100;Bas-Congo Province group;414;;-5.90;12.38
+AF-101;Red Sea Coast North group;478;;27.98;33.66
+AF-102;Erongo - Hardap Region group;464;;-23.03;14.21
+AF-103;Zambezia District group;181;;-17.83;37.73
+AF-104;Mediterranean Sea Coast East group;400;;36.88;7.04
+AF-105;Nyanga Province group;420;;-3.39;10.58
+AF-106;Cote d-Ivoire group;428;;4.77;-5.33
+AF-107;Cuanza Sul - Benguela Province group;401;;-11.91;13.16
+AF-108;Namibe Province group;401;;-15.41;12.00
+AF-109;Nile Delta and Sinai Region group;478;;31.38;31.96
+AF-110;Red Sea Coast South group;478;;24.56;35.33
+AF-111;Liberia group;434;;5.63;-9.54
+AF-112;Mediterranean Sea Coast Centre group;436;;31.55;18.77
+AF-113;Mediterranean Sea Coast East group;436;;32.31;23.30
+AF-114;Halaib Triangle group;466;;22.56;36.30
+AF-115;Red Sea State group;466;;20.00;37.73
+AF-116;Gulf of Aden West group;232;;10.97;44.63
+AF-117;Gulf of Aden East group;232;;11.35;48.66
+AF-118;Mediterranean Sea Coast group;446;;35.45;-4.24
+AF-119;Coetivy Island;379;;-7.13;56.28
+AN-001;Graham Land West -Adelaide Island- group;13;;-67.54;-68.00
+AN-002;Bouvet Island;24;24;-54.41;3.38
+AN-003;Heard Island;111;111;-53.13;73.21
+AN-004;Peter 1 Island;199;199;-68.84;-90.66
+AN-005;Macquarie Island;153;153;-54.63;158.88
+AN-006;Graham Land West -Biscoe Islands- group;13;;-65.79;-65.50
+AN-007;South Georgia Island;235;;-54.54;-36.63
+AN-008;South Orkney Islands;238;238;-60.63;-45.75
+AN-009;South Sandwich Islands;240;240;-58.00;-27.00
+AN-010;South Shetland Islands;241;241;-62.13;-58.38
+AN-011;Ross Island group;13;;-77.00;167.50
+AN-012;Graham Land West -Palmer Archipelago- group;13;;-64.25;-62.00
+AN-013;Trinity Peninsula group;13;;-63.50;-56.38
+AN-015;Queen Maud Land -Prince Harald etc- group;13;;-68.75;40.00
+AN-016;Antarctica;13;;-82.00;0.00
+AN-017;Adelie Land group;13;;-66.50;139.00
+AN-018;Palmer Land West -Alexander Island- group;13;;-70.75;-72.38
+AN-019;Balleny Islands;13;;-67.13;163.67
+AN-020;Scott Island;13;;-67.46;180.00
+AN-021;Shag Rocks;235;;-53.50;-41.75
+AS-001;Andaman Islands;11;;12.08;93.16
+AS-002;Bahrain Island;304;;26.04;50.59
+AS-003;Sri Lanka Island;315;;7.92;80.75
+AS-004;Cyprus;215,283;283;35.13;33.45
+AS-005;Kara Sea Coast West group;15;;73.22;80.25
+AS-006;Hong Kong group;321;;22.34;114.12
+AS-007;Honshu Island;339;;37.49;136.48
+AS-008;North Izu Islands;339;;34.19;139.38
+AS-009;Red Sea Coast group;492,2,382;;14.57;42.59
+AS-010;Zufar Region group;370;;17.29;54.72
+AS-011;Lakshadweep Islands-Laccadive Islands;142;;11.92;72.79
+AS-012;Kyushu-s Coastal Islands;339;;32.45;130.69
+AS-013;Maldives;159;159;3.27;73.25
+AS-014;Ash Sharqiyah - Al Wusta Region group;370;;20.46;58.13
+AS-015;Pinang State group;299;;5.35;100.27
+AS-016;Gulf of Aden West group;492,243;;13.07;45.16
+AS-017;Okinawa Islands;339,193;;27.00;127.47
+AS-018;Sakhalin Island;15;;50.20;143.17
+AS-019;Singapore;381;381;1.30;103.85
+AS-020;Taiwan Island;386;;23.59;121.00
+AS-021;Trucial Coast group;391;;25.02;53.79
+AS-022;Medvezh-i Islands-Bear Islands;15;;70.78;161.50
+AS-023;Amami Islands;339;;27.77;129.24
+AS-024;Yaeyama Islands;339;;24.34;123.66
+AS-025;Kuril-skiye -Kuril- Islands South;15;;45.18;148.42
+AS-026;Cheju-do Province -Cheju Island- group;137;;33.38;126.50
+AS-027;Vrangelya -Wrangel- Island;15;;71.21;-178.50
+AS-028;Anzhu Islands;15;;75.42;143.17
+AS-029;Lyakhovskiye Islands;15;;73.75;139.50
+AS-030;Kazan -Volcano- Islands;192;;24.85;141.38
+AS-031;Chichi - Haha - Muko Islands-Bonin Islands-Ogasawara;192;;27.13;141.75
+AS-032;Osumi Islands;339;;30.54;130.50
+AS-033;Nicobar Islands;11;;7.96;93.25
+AS-036;Iki - Tsushima Islands;339;;34.21;129.63
+AS-037;Koshikijima Islands;339;;31.75;129.81
+AS-038;East Siberian Sea Coast group;15;;69.47;167.50
+AS-039;Komandorskiye -Commander- Islands;15;;54.91;166.92
+AS-040;Goto Islands;339;;32.76;128.61
+AS-041;Oki Islands;339;;36.17;133.17
+AS-042;Severnaya Zemlya -North Land-;15;;79.66;98.91
+AS-043;South Izu Islands;339;;31.46;140.04
+AS-044;Sea of Okhotsk Coast Centre group;15;;54.77;137.10
+AS-045;Kyongsang-bukto Prov -Ullung Island- group;137;;37.33;131.35
+AS-046;Pahang - Johor State East group;299;;2.75;104.00
+AS-047;Daito Islands;339;;25.21;131.25
+AS-048;De Longa Islands;15;;76.38;153.25
+AS-049;Tokara Islands;339;;29.38;129.42
+AS-050;Sergeya Kirova Islands;15;;77.29;90.25
+AS-051;Spratly Islands;247;247;9.00;114.00
+AS-053;Malay Peninsula West group;387;;8.48;98.59
+AS-054;Laptev Sea Coast West group;15;;77.14;104.50
+AS-055;Vize Island;15;;79.54;76.75
+AS-056;Danjo Islands;339;;32.03;128.40
+AS-057;Uyedineniya Island;15;;77.50;82.50
+AS-058;Perlis - Kedah State group;299;;6.04;99.76
+AS-059;Sea of Okhotsk Coast group;15;;59.36;150.47
+AS-060;Cholla-namdo Province group;137;;34.67;126.71
+AS-061;Ratmanova -Big Diomede- Island;15;;65.78;-169.08
+AS-062;Habomai Islands;15;;43.63;146.43
+AS-063;Laptev Sea Coast East group;15;;74.83;109.66
+AS-064;Bering Sea Coast South group;15;;58.95;166.15
+AS-065;Chukchi Sea Coast East group;15;;67.10;-173.29
+AS-066;Sea of Japan Coast group;15;;44.79;134.83
+AS-067;Uji - Kusagaki Islands;339;;31.04;129.46
+AS-068;Kara Sea Coast Centre group;15;;74.72;86.50
+AS-069;Iony Island;15;;56.42;143.39
+AS-070;East Siberian Sea Coast East group;15;;70.25;157.50
+AS-071;Bering Sea Coast North group;15;;65.13;-173.29
+AS-072;Perak State group;299;;4.47;100.54
+AS-073;Kelantan - Terengganu State group;299;;5.20;102.91
+AS-074;Selangor - Negeri Sembilan State group;299;;3.10;101.36
+AS-075;Macau group;152;;22.17;113.60
+AS-076;Shikoku Island;339;;33.62;133.44
+AS-077;Kyushu Island;339;;32.46;130.84
+AS-078;Hokkaido Island;339;;43.45;142.80
+AS-079;Miyako Islands;339;;24.75;125.04
+AS-080;Ch-ungch-ong-namdo Province group;137;;36.53;126.14
+AS-081;Kyongsang-bukto - Kyongsang-namdo Province group;137;;35.83;128.71
+AS-082;Laptev Sea Coast Centre group;15;;72.36;127.00
+AS-083;Kara Sea Coast East group;15;;72.30;74.00
+AS-084;Cheju-do Province -Ch-uja Islands- group;137;;33.97;126.34
+AS-085;Cholla-namdo Province -Soan Islands- group;137;;34.15;126.66
+AS-086;Izvestiy TS-I-K Islands;15;;75.88;82.50
+AS-087;Arkticheskogo Instituta Islands;15;;75.34;82.00
+AS-088;Qatar group;376;;25.41;51.60
+AS-089;Kara Sea Coast West group;15;;70.60;67.30
+AS-090;Kyonggi-do Province -Tokchok Islands- group;137;;37.10;126.06
+AS-091;Sea of Okhotsk Coast group;15;;57.41;157.58
+AS-092;Bering Sea Coast South group;15;;64.08;178.75
+AS-093;Cholla-namdo Province -Huksan Islands- group;137;;34.41;125.29
+AS-094;Hainan Province -Hainan Island- group;318;;19.10;110.00
+AS-095;Bering Sea Coast group;15;;54.09;160.17
+AS-096;Karnataka State group;324;;13.81;74.45
+AS-097;Melaka - Johor State West group;299;;1.81;102.80
+AS-098;Aydin - Mugla Province group;390;;37.08;28.15
+AS-099;Canakkale - Balikesir - Izmir Province group;390;;38.95;26.59
+AS-100;Israel group;336;;32.33;34.80
+AS-101;Malay Peninsula East group;387;;10.50;99.69
+AS-102;Kinmen -Quemoy- Island;386;;24.44;118.40
+AS-103;P-enghu -Pescadores- Islands;386;;23.46;119.50
+AS-104;Kara Sea Coast East group;15;;76.06;95.50
+AS-105;Kyonggi-do Province group;137;;37.41;126.19
+AS-106;Minicoy Island;142;;8.27;73.03
+AS-107;Gulf of Thailand North group;387;;12.75;100.97
+AS-108;Lebanon group;354;;33.86;35.55
+AS-109;Obskaya Gulf group;15;;68.58;73.81
+AS-110;Tungsha -Pratas- Island;505;505;20.70;116.75
+AS-111;The Gulf group;378;;26.40;49.97
+AS-112;Al Batinah - Masqat Region group;370;;23.98;57.72
+AS-113;Matsu Islands;386;;26.18;120.28
+AS-114;Sea of Okhotsk Coast South group;15;;51.04;140.25
+AS-115;Antalya Province group;390;;36.45;30.94
+AS-116;Huang Yan Island -Scarborough Reef-;506;506;15.12;117.84
+AS-117;Honshu-s Coastal Islands West;339;;35.65;133.82
+AS-118;Kuwait group;348;;29.30;48.31
+AS-119;Musandam Region group;370;;26.08;56.38
+AS-120;Cyprus-s Coastal Islands;215;;35.13;33.45
+AS-121;Nordenshel-da Archipelago;15;;76.83;96.25
+AS-122;Kyonggi-do Province West group;137;;37.86;124.70
+AS-123;Icel - Adana - Hatay Province group;390;;36.41;34.40
+AS-124;Gulf of Oman group;391;;25.30;56.34
+AS-125;Gulf of Thailand North East group;387;;12.00;102.46
+AS-126;Malay Peninsula South West group;387;;6.71;99.59
+AS-127;Chittagong Region group;305;;21.59;91.71
+AS-128;Gulf of Thailand group;293;;9.36;104.43
+AS-129;Guangdong Province East group;318;;22.70;115.52
+AS-130;South China Sea Coast South group;293;;9.48;106.58
+AS-131;Guangdong Province West group;318;;21.48;111.72
+AS-132;Gulf of Tongking North group;293;;20.73;107.00
+AS-133;Cambodia group;312;;10.72;103.64
+AS-134;Hebei - Tianjin Province group;318;;39.13;118.69
+AS-135;Jiangsu Province group;318;;33.37;120.56
+AS-136;Shanghai Province group;318;;31.30;121.63
+AS-137;Zhejiang Province North group;318;;29.96;121.66
+AS-138;Fujian Province group;318;;25.31;118.97
+AS-139;Guangxi Autonomous Region group;318;;20.94;108.88
+AS-140;Khulna - Barisal Region group;305;;22.20;90.06
+AS-141;Zhejiang Province South group;318;;28.06;121.39
+AS-142;Sea of Okhotsk Coast group;15;;53.34;156.09
+AS-143;Hainan Province -Xisha Islands- group-Paracel Islands;318;;16.25;112.00
+AS-144;Tenasserim Region South group;309;;11.38;98.04
+AS-145;Malay Peninsula South East group;387;;7.62;101.02
+AS-146;Shandong Province North East group;318;;37.73;121.38
+AS-147;Hokkaido-s Coastal Islands;339;;43.44;142.59
+AS-148;Cholla-bukto Province group;137;;35.80;126.30
+AS-149;Sakhalin-s Coastal Islands;15;;50.17;143.00
+AS-150;Shandong Province South group;318;;36.03;120.95
+AS-151;Liaoning Province West group;318;;39.80;121.05
+AS-152;Laptev Sea Coast West group;15;;73.97;116.25
+AS-153;West Bengal State group;324;;21.79;88.31
+AS-154;Black Sea Coast East group;390;;41.52;38.27
+AS-155;Taiwan-s Coastal Islands;386;;23.75;121.09
+AS-156;Ushakova Island;15;;80.91;79.75
+AS-157;South China Sea Coast Centre group;293;;11.37;108.56
+AS-158;Liaoning Province East group;318;;39.25;122.67
+AS-159;Black Sea Coast West group;390;;41.61;32.06
+AS-160;Shandong Province North West group;318;;37.72;118.91
+AS-161;Kerala State group;324;;10.50;76.00
+AS-162;South China Sea Coast North group;293;;14.50;108.84
+AS-163;Laptev Sea Coast East group;15;;72.07;137.50
+AS-164;East Siberian Sea Coast West group;15;;71.79;147.50
+AS-165;Arakan Region group;309;;19.05;93.47
+AS-166;Hormozgan Province group;330;;26.38;55.97
+AS-167;Irrawaddy - Yangon - Pegu Region group;309;;16.54;95.49
+AS-168;Kangwon-do Province group;137;;37.88;128.87
+AS-169;Maharashtra State group;324;;17.95;73.13
+AS-170;Shelikhova Bay group;15;;60.48;158.25
+AS-171;Sri Lanka-s Coastal Islands;315;;7.92;80.75
+AS-172;Sea of Okhotsk Coast North group;15;;57.75;142.22
+AS-173;Tamil Nadu State group;324;;10.75;78.77
+AS-174;Chukchi Sea Coast West group;15;;69.72;175.25
+AS-175;Gujarat State West group;324;;22.22;69.34
+AS-176;Gujarat State East group;324;;21.35;71.72
+AS-177;Goa State group;324;;15.34;73.87
+AS-178;Andhra Pradesh State North group;324;;17.70;83.08
+AS-179;Orissa State group;324;;20.38;86.19
+AS-180;Balochistan Province group;372;;25.13;64.17
+AS-181;Sindh Province group;372;;24.25;67.40
+AS-182;Mon Region group;309;;16.09;97.34
+AS-183;Tenasserim Region North group;309;;14.06;98.07
+AS-184;Preparis Channel group;309;;14.41;93.45
+AS-185;Gulf of Tongking South group;293;;18.07;106.98
+AS-186;Syria group;384;;35.28;35.83
+AS-187;Gulf of Aden East group;492;;15.10;50.05
+AS-188;Khuzestan Province group;330;;30.13;49.30
+AS-189;Bushehr Province group;330;;28.76;51.38
+AS-190;Red Sea Coast North -Tabuk Province- group;378;;26.94;35.92
+AS-191;Red Sea Coast Centre -Al Madinah - Makkah Province- group;378;;21.29;39.47
+AS-192;Red Sea Coast South -Jizan Province- group;378;;17.25;41.77
+AS-193;Farasan Islands;378;;16.82;41.77
+AS-194;Senkaku Islands;339;;25.84;124.05
+AS-195;P-yongan-Bukto - P-yongan-Namdo Province group;344;;39.30;124.78
+AS-196;Nam-p-o-si - Hwanghae-Namdo Province group;344;;38.17;125.38
+AS-197;Hamgyong-Bukto - Hamgyong-Namdo Province group;344;;40.80;129.07
+AS-198;Kangwon-do Province group;344;;38.94;127.87
+AS-199;Andhra Pradesh State South group;324;;14.88;80.67
+AS-200;Shikoku-s Coastal Islands;339;;33.62;133.44
+AS-201;Sea of Marmara Islands;390;;40.69;27.84
+AS-202;Hawar Islands;304;;25.66;50.77
+AS-203;Shelikhova Bay group;15;;60.84;162.37
+AS-204;Kuril-skiye -Kuril- Islands North;15;;48.84;154.06
+AS-205;Bering Sea Coast North group;15;;60.86;172.40
+AS-206;Honshu-s Coastal Islands East;339;;37.66;139.13
+AS-207;Chukchi Sea Coast Centre group;15;;68.80;-179.50
+EU-001;Dodecanese;45;45;36.39;27.85
+EU-002;Aland Islands;5;5;60.14;20.38
+EU-003;Eastern Azores group;149;;37.41;-25.50
+EU-004;Balearic Islands;21;21;39.34;2.75
+EU-005;Great Britain;223,294,279;;54.25;-2.21
+EU-006;Aran Islands;245;;53.11;-9.70
+EU-007;Blasket Islands;245;;52.09;-10.57
+EU-008;Inner Hebrides;279;;56.66;-6.21
+EU-009;Orkney;279,223;;59.07;-3.42
+EU-010;Outer Hebrides-Western Isles;279;;57.96;-6.73
+EU-011;Isles of Scilly;223;;49.95;-6.29
+EU-012;Shetland;279;;60.23;-1.38
+EU-013;Jersey;122;;49.23;-2.08
+EU-014;Corsica Island;214;;42.19;9.04
+EU-015;Crete Island;40;;35.30;24.92
+EU-016;Dalmatia South group;497;;42.98;16.98
+EU-017;Eolie Islands-Lipari Islands;248;;38.60;14.79
+EU-018;Faroe Islands;222;222;61.91;-7.00
+EU-019;Franz Josef Land;61;;80.80;54.75
+EU-020;Gotland County -Gotland Island- group;284;;57.66;18.66
+EU-021;Iceland;242;;64.96;-19.00
+EU-022;Jan Mayen Island;118;118;71.00;-8.50
+EU-023;Malta;257;257;35.96;14.42
+EU-024;Sardinia Island;225;;40.05;8.98
+EU-025;Sicily Island;248;;37.47;14.04
+EU-026;Spitsbergen Island-Svalbard Island;259;;78.29;16.13
+EU-027;Bear Island-Bjornoya;259;;74.41;19.09
+EU-028;Toscana -Tuscany- Region group;248;;43.11;10.60
+EU-029;Sjaelland Archipelago;221;;55.40;11.85
+EU-030;Bornholm Island;221;;55.14;14.96
+EU-031;Campania Region group;248;;40.60;14.71
+EU-032;Poitou-Charentes Region group;227;;45.95;-1.38
+EU-033;Vesteralen Islands - Troms County South group;266;;68.84;15.47
+EU-034;Hiiumaa - Saaremaa - Laanemaa County group;52;;58.60;22.65
+EU-035;Novaya Zemlya;54;;73.82;60.25
+EU-036;Trondelag County South - More og Romsdal County North group;266;;63.70;8.66
+EU-037;Kalmar County group;284;;57.09;16.64
+EU-038;Noord Holland - Friesland - Groningen Province group;263;;52.95;5.75
+EU-039;Chausey Islands;227;;48.89;-1.79
+EU-040;Estremadura Province group;272;;39.13;-9.25
+EU-041;Maddalena Archipelago;225;;41.23;9.41
+EU-042;Schleswig-Holstein State North West group;230;;54.70;8.63
+EU-043;Goteborg och Bohus - Halland County group;284;;57.77;11.93
+EU-044;Troms og Finnmark County Centre group;266;;70.62;23.84
+EU-045;Lazio Region group;248;;41.56;12.61
+EU-046;Troms og Finnmark County West group;266;;69.53;19.31
+EU-047;Niedersachsen State group;230,81;;53.61;7.81
+EU-048;Bretagne -Morbihan- Region group;227;;47.50;-3.00
+EU-049;North Aegean Islands -Voreio Aigaio-;236;;38.78;26.02
+EU-050;Puglia -Foggia- Region group;248;;41.81;15.68
+EU-051;Ustica Island;248;;38.71;13.20
+EU-052;Ipeiros - Dytiki Ellas Region group;236;;38.58;20.54
+EU-053;Market Reef;167;167;60.30;19.13
+EU-054;Egadi Islands;248;;37.98;12.21
+EU-055;Vestland - Rogaland County group;266;;60.25;5.40
+EU-056;More og Romsdal County Centre group;266;;62.70;6.67
+EU-057;Mecklenburg-Vorpommern State group;230;;54.33;12.43
+EU-058;Provence-Cote d-Azur -Alpes Maritimes- Region group;227;;43.63;7.23
+EU-059;St Kilda;279;;57.84;-8.56
+EU-060;Sterea Ellas Region group;236;;38.50;23.69
+EU-061;Agder - Vestfold og Telemark - Viken County group;266;;58.73;8.79
+EU-062;Nordland - Trondelag County North group;266;;66.40;13.34
+EU-063;Spitsbergen-s Coastal Islands-Svalbard-s Coastal Islands;259;;78.50;22.00
+EU-064;Pays de la Loire Region group;227;;46.86;-1.88
+EU-065;Bretagne -Finistere North West- Region group;227;;48.30;-4.72
+EU-066;Solovetskiye Islands;54;;65.08;35.88
+EU-067;Kyklades -Cyclades-;236;;37.09;25.09
+EU-068;Bretagne -Finistere South West- Region group;227;;47.95;-4.64
+EU-069;Columbretes Islands;281;;39.87;0.63
+EU-070;Provence-Cote d-Azur -Var- Region group;227;;43.22;6.30
+EU-071;Vestmannaeyjar -Westman Islands-;242;;63.39;-20.40
+EU-072;Thessalia Region group;236;;39.49;23.50
+EU-073;Puglia -Taranto- Region group;248;;40.40;17.32
+EU-074;Bretagne -Cotes-d-Armor Centre- Region group;227;;48.85;-2.83
+EU-075;Peloponnisos -Argolis- - Attiki Region group;236;;37.70;23.40
+EU-076;Lofoten Islands;266;;67.93;13.47
+EU-077;La Coruna - Lugo Province group;281;;43.13;-8.23
+EU-078;Gerona Province group;281;;42.05;3.10
+EU-079;More og Romsdal County South group;266;;62.29;5.71
+EU-080;Pontevedra Province group;281;;42.22;-8.89
+EU-081;Basse-Normandie -Manche East- Region group;227;;49.60;-1.54
+EU-082;Barents Sea Coast West group;54;;69.42;33.91
+EU-083;Liguria Region group;248;;44.09;8.78
+EU-084;Uppsala - Stockholm County group;284;;59.67;18.44
+EU-085;Kolguev Island;54;;69.08;49.25
+EU-086;Pechorskoye Sea Coast East group;54;;69.40;61.55
+EU-087;Vasternorrland County group;284;;62.80;18.37
+EU-088;Kattegat group;221;;57.00;11.25
+EU-089;Western Azores group;149;;39.54;-31.16
+EU-090;Palagruza Islands;497;;42.38;16.30
+EU-091;Puglia -Lecce - Brindisi - Bari- Region group;248;;40.56;17.40
+EU-092;Summer Isles;279;;57.99;-5.44
+EU-093;Alicante - Murcia Province group;281;;38.13;-0.65
+EU-094;Bretagne -Finistere South- Region group;227;;47.77;-3.96
+EU-095;Provence-Cote d-Azur -Bouches du Rhone- Region group;227;;43.31;4.95
+EU-096;Lansi-Suomi -Turku- Province group;224;;60.33;21.90
+EU-097;Etela-Suomi -Uusimaa- Province group;224;;60.00;24.69
+EU-099;Les Minquiers Islands;122;;48.98;-2.14
+EU-100;Cerbicales Islands;214;;41.55;9.38
+EU-101;Lansi-Suomi -Vaasa- Province group;224;;63.06;22.15
+EU-102;Pechorskoye Sea Coast Centre group;54;;68.60;55.00
+EU-103;Saltee Islands;245;;52.11;-6.61
+EU-104;Sanguinaires Islands;214;;41.88;8.59
+EU-105;Bretagne -Finistere North- Region group;227;;48.63;-4.24
+EU-106;St Tudwal-s Islands;294;;52.80;-4.46
+EU-107;Bretagne -Cotes-d-Armor West- Region group;227;;48.80;-3.41
+EU-108;Treshnish Isles;279;;56.48;-6.45
+EU-109;Farne Islands;223;;55.64;-1.61
+EU-110;Istra group;497;;45.14;13.91
+EU-111;Monach Islands;279;;57.52;-7.65
+EU-112;Shiant Islands;279;;57.89;-6.38
+EU-113;Peloponnisos -Lakonia- - Kythira Region group;236;;36.44;23.13
+EU-114;Guernsey group;106;106;49.58;-2.46
+EU-115;Ireland -Ireland - Northern Ireland-;245,265;;53.41;-8.04
+EU-116;Isle of Man;114;114;54.25;-4.54
+EU-117;Gulf of Finland North group;54,151;;60.45;28.15
+EU-118;Flannan Isles;279;;58.28;-7.63
+EU-119;White Sea Coast East group;54;;66.39;42.46
+EU-120;English Coastal Islands;223;;52.81;-2.00
+EU-121;Irish Coastal Islands;245;;53.41;-8.32
+EU-122;Northern Irish Coastal Islands;265;;54.67;-6.17
+EU-123;Scottish Coastal Islands;279;;56.66;-3.96
+EU-124;Welsh Coastal Islands;294;;52.42;-4.23
+EU-125;Jylland West group;221;;55.82;8.34
+EU-126;Lappi Province group;224;;65.70;24.60
+EU-127;Schleswig-Holstein State South West group;230;;54.11;8.41
+EU-128;Schleswig-Holstein State East group;230;;54.43;10.46
+EU-129;Usedom Island-Uznam Island;230,269,81;;54.02;14.04
+EU-130;Friuli-Venezia Giulia Region group;248;;45.69;13.43
+EU-131;Veneto Region group;248;;45.22;12.61
+EU-132;Szczecin - Koszalin Province group;269;;54.15;15.38
+EU-133;Gulf of Finland South group;54;;59.86;28.43
+EU-134;Bilbao - San Sebastian -Basque Country- Province group;281;;43.40;-2.48
+EU-135;Vasterbotten County group;284;;64.23;20.46
+EU-136;Kvarner group;497;;44.88;14.80
+EU-137;Skane County group;284;;55.89;13.48
+EU-138;Blekinge County group;284;;56.13;15.31
+EU-139;Norrbotten County group;284;;65.45;22.85
+EU-140;Etela-Suomi -Kymi- Province group;224;;60.39;27.20
+EU-141;Troms og Finnmark County East group;266;;70.50;28.89
+EU-142;Oviedo - Santander Province group;281;;43.53;-5.10
+EU-143;Cadiz - Huelva Province group;281;;36.60;-6.33
+EU-144;Calabria - Basilicata region group;248;;39.14;16.43
+EU-145;Algarve Province group;272;;37.19;-8.21
+EU-146;Zuid Holland - Zeeland Province group;263;;51.85;3.94
+EU-147;White Sea Coast group;54;;65.27;34.95
+EU-148;Languedoc-Roussillon Region group;227;;42.99;3.63
+EU-149;Tallinn - Harjumaa - Virumaa County group;52;;59.53;25.88
+EU-150;Minho - Douro Litoral - Beira Litoral Province group;272;;40.87;-8.84
+EU-151;Castellon - Valencia Province group;281;;39.70;0.08
+EU-152;Almeria - Grande - Malaga Province group;281;;36.86;-3.44
+EU-153;White Sea Coast West group;54;;64.87;38.53
+EU-156;Basse-Normandie -Manche West- Region group;227;;49.22;-1.72
+EU-157;Bretagne -Cotes-d-Armor East - Ille et Vilaine- Region group;227;;48.67;-2.04
+EU-158;Peloponnisos -Messinia- Region group;236;;37.01;21.91
+EU-159;Aquitaine Region group;227;;44.49;-1.44
+EU-160;Barents Sea Coast group;54;;67.56;45.59
+EU-161;Barents Sea Coast East group;54;;67.63;39.25
+EU-162;White Sea Coast group;54;;66.60;36.27
+EU-163;Montenegro group-Crna Gora group;514,296;;42.11;18.96
+EU-164;Corsica-s Coastal Islands;214;;42.19;9.04
+EU-165;Sardinia-s Coastal Islands;225;;40.05;8.98
+EU-166;Sicily-s Coastal Islands;248;;37.47;14.04
+EU-167;Baixo Alentejo Province group;272;;37.98;-8.85
+EU-168;Iceland-s Coastal Islands;242;;64.96;-19.00
+EU-169;Albania group;7;;40.77;19.62
+EU-170;Dalmatia North group;497;;44.16;15.24
+EU-171;Jylland North group;221;;57.27;9.46
+EU-172;Jylland East and Fyn group;221;;55.70;10.25
+EU-173;Lansi-Suomi -Pori- Province group;224;;61.51;21.34
+EU-174;Makedonia - Thraki Region group;236;;40.44;24.29
+EU-175;Central Azores group;149,272;;38.63;-27.75
+EU-176;Gavleborg County group;284;;61.39;17.38
+EU-177;Sodermanland - Ostergotland County group;284;;58.46;17.25
+EU-178;Parnumaa County - Saaremaa County South group;52;;58.12;23.83
+EU-179;Black Sea Coast group;288;;46.31;32.47
+EU-180;Black Sea Coast group;288,54;;45.23;34.53
+EU-181;Bulgaria group;212;;42.85;28.04
+EU-182;Black Sea Coast group;288;;45.92;30.41
+EU-183;Sacalinu Mare Island;275;;44.47;29.13
+EU-184;Oulu Province group;224;;64.87;24.50
+EU-185;Black Sea Coast group;54;;44.38;38.30
+EU-186;Turkey group;390;;40.38;26.23
+EU-187;Crete-s Coastal Islands;40;;35.23;24.92
+EU-188;Pechorskoye Sea Coast West group;54;;68.07;50.00
+EU-189;Isle of Rockall;279;;57.60;-13.70
+EU-190;Viktoriya Island;61;;80.14;36.84
+EU-191;Fericirii-Nova Zemlya Island;275,288;;45.19;29.77
+EU-192;Kataja-Inakari Island;224,284;;65.70;24.14
+NA-001;Great Bahama Bank group;60;;23.64;-76.50
+NA-002;Caicos Islands;89;;21.58;-71.79
+NA-003;Turks Islands;89;;21.38;-71.16
+NA-004;North Slope Borough Centre group;6;;70.61;-150.83
+NA-005;Bermuda;64;64;32.34;-64.75
+NA-006;NWT-Nunavut -Victoria Island- group;1;;71.16;-110.13
+NA-007;Nunavut -Southampton Island- group;1;;64.28;-84.25
+NA-008;Nunavut -Ellesmere Island- group;1;;79.75;-76.50
+NA-009;Nunavut -Devon Island- group-;1;;76.13;-92.59
+NA-010;Nova Scotia Province -Cape Breton Island- group;1;;46.28;-60.63
+NA-011;Clipperton Island;36;36;10.30;-109.22
+NA-012;Coco-s Island;37;37;5.55;-87.05
+NA-013;Caribbean Sea Coast Centre group;86;;12.75;-83.21
+NA-014;New Brunswick Province South group;1;;45.13;-65.78
+NA-015;Cuba -main island and coastal islands not qualifying for other groups-;70,105;105;21.52;-79.56
+NA-016;Cayman Islands;69;69;19.50;-80.58
+NA-017;Baja California State South West group;50;;29.00;-115.05
+NA-018;Greenland -main island and coastal islands not qualifying for other groups-;237;;71.88;-42.75
+NA-019;Kodiak group;6;;57.71;-153.25
+NA-020;Aves Island;17;17;15.71;-63.64
+NA-021;Barbados;62;62;13.13;-59.54
+NA-022;Anguilla;12;12;18.41;-63.19
+NA-023;British Virgin Islands;65;65;18.54;-64.55
+NA-024;Grenada;77;;12.11;-61.71
+NA-025;The Grenadines;98;;12.80;-61.28
+NA-026;New York State group;291;;40.89;-73.05
+NA-027;Newfoundland Island -main island and coastal islands not qualifying for other groups-;1;;49.13;-56.04
+NA-028;Pribilof Islands;6;;56.92;-169.96
+NA-029;Prince Edward Island;1;;46.55;-63.23
+NA-030;Revillagigedo Islands;204;;19.04;-111.55
+NA-031;Rhode Island State group;291;;41.41;-71.51
+NA-032;St Pierre and Miquelon Islands;277;277;46.96;-56.30
+NA-033;San Andres Island;216;;12.34;-81.63
+NA-034;Florida State Centre West -Pasco to Sarasota County- group;291;;27.71;-82.66
+NA-035;Santanilla Islands-Swan Islands-Cisne Islands;80;;17.41;-83.88
+NA-036;British Columbia Province -Vancouver Island- group;1;;49.63;-126.22
+NA-037;Near Islands -Semichi Islands- group;6;;52.70;174.03
+NA-038;Quebec Province -La Madeleine Islands- group;1;;47.50;-61.70
+NA-039;Andreanof Islands;6;;52.02;-175.21
+NA-040;St Lawrence Island;6;;63.33;-170.25
+NA-041;Alexander Archipelago;6;;56.63;-133.75
+NA-042;Valdez-Cordova Census Area West group;6;;60.16;-147.13
+NA-043;Nunavut -Sverdrup Islands- group;1;;79.54;-95.75
+NA-044;Newfoundland Province -Labrador- South group;1;;52.88;-56.70
+NA-045;Quintana Roo State North group;50;;21.33;-87.02
+NA-046;Massachusetts State South -Bristol to Barnstable County- group;291;;41.47;-70.51
+NA-047;Nunavut -Baffin Island- group;1;;67.84;-75.63
+NA-048;Bimini Islands;60;;25.42;-79.09
+NA-049;Providencia Island -include Santa Catalina-;216;;13.35;-81.38
+NA-050;North Slope Borough East group;6;;70.08;-144.33
+NA-051;BC Province -Haida Gwaii- group;1;;53.08;-132.08
+NA-052;Florida State South West -Collier - Monroe County- group;291;;25.71;-81.35
+NA-053;Trinity Islands;6;;56.50;-154.38
+NA-054;Berry Islands;60;;25.63;-77.79
+NA-055;Maine State East -Knox to Washington County- group;291;;44.40;-68.09
+NA-056;La Juventud Island;70;;21.75;-82.30
+NA-057;Bahia Islands;80;;16.28;-86.41
+NA-058;Georgia State group;291;;31.39;-81.16
+NA-059;Fox Islands;6;;53.88;-166.25
+NA-060;Valle - Choluteca Department group;80;;13.21;-87.56
+NA-061;British Columbia Province North group;1;;53.02;-129.05
+NA-062;Florida State -Florida Keys- group;291;;25.02;-81.13
+NA-063;Sable Island;211;211;43.97;-59.95
+NA-064;Near Islands -Agattu and Attu- group;6;;52.71;173.07
+NA-065;Washington State North group;291;;48.16;-122.86
+NA-066;California State South -Orange - San Diego County- group;291;;33.14;-118.40
+NA-067;North Carolina State East -Carteret to Currituck County- group;291;;35.53;-76.00
+NA-068;New Brunswick Province North group;1;;47.04;-65.05
+NA-069;Florida State South West -Charlotte - Lee County- group;291;;26.63;-82.13
+NA-070;Rat Islands;6;;51.88;177.79
+NA-071;Chiriqui - Veraguas South Province group;88;;7.75;-81.78
+NA-072;Panama - Darien Province group;88;;8.12;-78.97
+NA-073;Corozal - Belize District group;66;;17.80;-88.05
+NA-074;Nunivak Island;6;;60.09;-166.50
+NA-075;British Columbia Province -Gulf Islands- group;1;;48.88;-123.50
+NA-076;Florida State North West -Jefferson to Hernando County- group;291;;29.29;-83.37
+NA-077;Quebec Province -Anticosti Island- group;1;;49.50;-63.08
+NA-078;Baja California Sur State South West group;50;;24.15;-111.21
+NA-079;Florida State -Dry Tortugas Islands- group;291;;24.66;-83.00
+NA-080;Little Bahama Bank group;60;;26.60;-78.00
+NA-081;Nova Scotia Province East group;1;;44.50;-63.25
+NA-082;Mississippi State group;291;;30.29;-88.94
+NA-083;Virginia State group;291;;37.28;-75.75
+NA-084;Quebec Province -St Lawrence Gulf- East group;1;;50.81;-59.05
+NA-085;Florida State North West -Bay to Wakulla County- group;291;;29.91;-85.04
+NA-086;Ciego de Avila - Camaguey Province North group;70;;22.09;-77.97
+NA-087;Shumagin Islands;6;;55.17;-160.00
+NA-088;Bocas del Toro Province group;88;;9.19;-81.90
+NA-089;Louisiana State East -St Bernard Parish- group;291;;29.81;-89.31
+NA-090;Quintana Roo State Centre group;50;;20.33;-86.98
+NA-091;British Columbia Province South group;1;;50.00;-125.13
+NA-092;Texas State West -Cameron to Calhoun County- group;291;;27.16;-96.96
+NA-093;Pinar del Rio - La Habana Province group;70;;22.50;-83.38
+NA-094;St Paul Island;252;252;47.19;-60.17
+NA-095;Desecheo Island;43;43;18.38;-67.47
+NA-096;Hispaniola;72,78;;18.80;-71.37
+NA-097;Jamaica;82;82;17.75;-77.00
+NA-098;Navassa Island;182;182;18.40;-75.05
+NA-099;Puerto Rico;202;;18.23;-66.44
+NA-100;Antigua and Barbuda;94;94;17.31;-62.01
+NA-101;Dominica;95;95;15.42;-61.35
+NA-102;Guadeloupe;79;;16.18;-61.42
+NA-103;Montserrat;96;96;16.75;-62.20
+NA-104;St Kitts and Nevis;249;249;17.27;-62.71
+NA-105;St Martin-Sint Maarten;518,213;;18.07;-63.09
+NA-106;Virgin Islands;285;285;18.05;-64.84
+NA-107;Martinique;84;84;14.63;-61.00
+NA-108;St Lucia;97;97;13.92;-60.97
+NA-109;St Vincent;98;;13.25;-61.20
+NA-110;South Carolina State group;291;;32.97;-79.74
+NA-111;New Jersey State group;291;;39.70;-74.72
+NA-112;North Carolina State West -Brunswick to Carteret County- group;291;;34.28;-77.61
+NA-113;South Bahamas group;60;;22.04;-73.58
+NA-114;Les Saintes Islands;79;;15.86;-61.61
+NA-115;Clarion Island;204;;18.38;-114.75
+NA-116;Puntarenas Province West group;308;;9.75;-84.62
+NA-117;Puntarenas Province East group;308;;8.68;-83.46
+NA-118;British Columbia Province -Dundas Islands- group;1;;54.50;-130.92
+NA-119;Louisiana State Centre -Terrebonne Parish- group;291;;29.23;-90.88
+NA-120;Louisiana State West -Cameron to St Mary Parish- group;291;;29.59;-92.53
+NA-121;Dillingham Census Area group;6;;58.69;-159.17
+NA-122;Dominican Republic-s Coastal Islands;72;;18.73;-69.94
+NA-123;Turneffe Islands;66;;17.40;-87.71
+NA-124;Baja California Sur State South East group;50;;24.15;-110.17
+NA-125;Quebec Province -St Lawrence Gulf- West group;1;;49.78;-66.50
+NA-126;Nova Scotia Province South group;1;;43.63;-65.56
+NA-127;Nova Scotia Province West group;1;;44.86;-65.50
+NA-128;Quebec Province -St Lawrence Waterway- group;1;;48.05;-69.59
+NA-129;NWT -Banks Island- group;1;;72.75;-120.75
+NA-130;Nunavut -Baffin-s Coastal Islands- East group;1;;67.59;-73.50
+NA-131;Nunavut -Kitikmeot Region- East Centre group;1;;69.13;-99.84
+NA-132;Bajo Nuevo and Serranilla Bank Cays;216,19;;15.84;-79.29
+NA-133;Serrana Bank and Roncador Cays;216,228;;13.97;-80.59
+NA-134;Greenland-s Coastal Islands North West;237;;75.25;-59.38
+NA-135;Campeche State group;50;;20.48;-91.46
+NA-136;Connecticut State group;291;;41.15;-72.78
+NA-137;Maine State West -York to Knox County- group;291;;43.52;-69.97
+NA-138;Florida State North East -Brevard to Nassau County- group;291;;29.29;-81.00
+NA-139;Maryland State East group;291;;38.24;-75.20
+NA-140;Maryland State West group;291;;38.49;-76.16
+NA-141;Florida State South East -Dade to Indian River County- group;291;;26.75;-80.21
+NA-142;Florida State North West -Escambia to Walton County- group;291;;30.31;-86.78
+NA-143;Texas State East -Matagorda to Jefferson County- group;291;;29.03;-95.10
+NA-144;California State South -Santa Barbara to Los Angeles County- group;291;;34.33;-119.41
+NA-145;Sint Eustatius and Saba Islands;519,255;519;17.60;-63.21
+NA-146;St Barthelemy Island;516,213;516;17.91;-62.86
+NA-147;The Grenadines;77;;12.40;-61.50
+NA-148;Massachusetts State North -Barnstable to Essex County- group;291;;42.30;-70.47
+NA-149;Haiti-s Coastal Islands;78;;19.06;-73.11
+NA-150;Little Diomede Island;6;;65.70;-168.83
+NA-151;Greenland-s Coastal Islands South East;237;;63.13;-39.63
+NA-152;Nome Census Area North group;6;;65.66;-166.32
+NA-153;Yucatan State group;50;;21.77;-88.97
+NA-154;Nova Scotia Province North group;1;;45.50;-62.48
+NA-155;Limon Province group;308;;10.26;-83.11
+NA-156;Nunavut -Hudson Bay - Quebec Coast- North West group;1;;63.13;-73.25
+NA-157;Valdez-Cordova Census Area East group;6;;60.06;-144.79
+NA-158;Kenai - Cook Inlet group;6;;59.91;-151.95
+NA-159;Nunavut -King George Islands- group;1;;57.75;-79.50
+NA-160;Cortes - Atlantida - Colon Department group;80;;15.85;-86.62
+NA-161;Hoonah-Angoon Census Area North group;6;;58.50;-136.50
+NA-162;Baja California State North West group;50;;31.27;-116.58
+NA-163;Baja California State East group;50;;29.90;-113.81
+NA-164;Baja California Sur State North West group;50;;26.77;-113.69
+NA-165;Baja California Sur State North East group;50;;26.77;-111.72
+NA-166;Sonora State South group;50;;27.32;-110.53
+NA-167;Sonora State North group;50;;30.13;-113.22
+NA-168;Louisiana State South East -Lafourche to Plaquemines Parish- group;291;;29.23;-89.71
+NA-169;Washington State West group;291;;47.34;-124.16
+NA-170;San Blas Province group;88;;9.17;-78.22
+NA-171;Sinaloa State group;50;;24.34;-107.63
+NA-172;North Slope Borough North group;6;;70.97;-157.25
+NA-173;Nunavut -Hudson Bay - Quebec Coast- South group;1;;53.69;-78.62
+NA-174;Nunavut -Foxe Basin- group;1;;67.66;-78.66
+NA-175;Nunavut -Kitikmeot Region- West Centre group;1;;67.70;-111.02
+NA-176;Quebec Province -St Lawrence Gulf- Centre group;1;;50.19;-63.00
+NA-177;Quebec Province -Gaspe Peninsula- group;1;;48.66;-66.00
+NA-178;California State Centre -Sonoma to Santa Cruz County- group;291;;37.84;-122.65
+NA-179;Guadalupe Island;50;;29.04;-118.25
+NA-180;Stann Creek - Toledo District group;66;;16.51;-88.22
+NA-181;British Columbia Province -Estevan group-;1;;53.06;-129.65
+NA-182;NWT -Inuvik Region- East group;1;;70.00;-125.47
+NA-183;Guerrero State group;50;;17.16;-100.35
+NA-184;California State North -Del Norte to Mendocino County- group;291;;40.38;-124.04
+NA-185;Nunavut -Keewatin Region- group;1;;62.00;-91.63
+NA-186;Nunavut -Hudson Bay - Manitoba Coast- group;1;;58.41;-91.88
+NA-187;California State Centre -Monterey - San Luis Obispo County- group;291;;35.94;-121.31
+NA-188;Oaxaca State group;50;;15.97;-96.28
+NA-189;Nayarit - Jalisco State group;50;;20.86;-105.35
+NA-190;El Salvador group;74;;13.43;-88.90
+NA-191;Guanacaste Province group;308;;10.41;-85.58
+NA-192;NWT -Inuvik Region- West group;1;;69.58;-132.85
+NA-193;Yukon Territory group;1;;69.31;-138.72
+NA-194;Newfoundland Province -Labrador- North group;1;;59.46;-63.00
+NA-195;Nunavut -Hudson Bay - Quebec Coast- Centre group;1;;58.63;-77.85
+NA-196;Nunavut -Belcher Islands- group;1;;56.22;-79.16
+NA-197;Kenai Peninsula Borough group;6;;59.50;-150.31
+NA-198;Newfoundland-s Coastal Islands;1;;49.13;-56.00
+NA-199;St Martin-s Coastal Islands;213;;18.10;-63.06
+NA-200;Quintana Roo State South group;50;;19.00;-87.70
+NA-201;Ciego de Avila - Camaguey Province South group;70;;20.95;-78.64
+NA-202;Colon - Veraguas North Province group;88;;9.28;-80.16
+NA-203;Los Santos - Herrera - Cocle Province group;88;;7.79;-80.31
+NA-204;Matanzas - Villa Clara - Sancti Spiritus Province group;70;;22.41;-80.58
+NA-205;Newfoundland Province -Labrador- Centre group;1;;56.01;-59.58
+NA-206;Barren Islands;6;;58.88;-152.17
+NA-207;Nunavut -Hudson Bay - Ontario Coast- South group;1;;53.09;-80.96
+NA-208;Nunavut -Kitikmeot Region- East group;1;;69.59;-89.75
+NA-209;Caribbean Sea Coast South group;86;;11.47;-83.56
+NA-210;Nome Census Area Centre group;6;;64.38;-163.64
+NA-211;Oregon State group;291;;44.11;-124.34
+NA-212;Pacific Ocean Coast group;86;;12.10;-86.72
+NA-213;Alabama State group;291;;30.44;-87.97
+NA-214;Nome Census Area South group;6;;63.64;-161.75
+NA-215;Northwest Arctic Borough group;6;;67.03;-163.21
+NA-216;Northern Alaska Peninsula West group;6;;55.72;-161.57
+NA-217;New Hampshire State group;291;;42.97;-70.70
+NA-218;Las Tunas - Holguin - Granma Province group;70;;20.61;-75.94
+NA-219;Cay Sal Bank Cays;60;;23.81;-80.00
+NA-220;Greenland-s Coastal Islands South West;237;;63.13;-49.38
+NA-221;Veracruz State North group;50;;21.13;-97.16
+NA-222;Southern Alaska Peninsula West group;6;;55.13;-162.19
+NA-223;Gracias a Dios Department group;80;;15.59;-83.50
+NA-224;Veracruz State South group;50;;19.07;-95.34
+NA-225;Nunavut -Prince of Wales and Somerset Islands- group;1;;72.70;-96.13
+NA-226;Colima - Michoacan State group;50;;18.53;-103.41
+NA-227;Nunavut -Kitikmeot Region- West group;1;;69.13;-117.55
+NA-228;Caribbean Sea Coast North group;86;;14.25;-83.03
+NA-229;Nunavut -Hudson Bay - Quebec Coast- North East group;1;;59.79;-67.75
+NA-230;Nunavut -Ottawa Islands- group;1;;59.50;-80.34
+NA-231;Nunavut -Hudson Bay - Ontario Coast- North group;1;;56.00;-85.59
+NA-232;St Matthew Island;6;;60.41;-172.67
+NA-233;Delarof Islands;6;;51.55;-178.75
+NA-234;Islands of Four Mountains;6;;52.75;-170.50
+NA-235;Semidi Islands;6;;55.95;-156.25
+NA-236;Sanak Islands;6;;54.39;-162.63
+NA-237;Southern Alaska Peninsula East group;6;;57.45;-155.69
+NA-238;Southern Alaska Peninsula Centre group;6;;56.17;-158.75
+NA-239;Northern Alaska Peninsula East group;6;;57.58;-158.54
+NA-240;Bethel Census Area group;6;;59.73;-163.42
+NA-241;Kusilvak Census Area group;6;;62.10;-164.46
+NA-242;North Slope Borough West group;6;;69.24;-163.71
+NA-243;Greenland-s Coastal Islands North East group;237;;75.25;-28.13
+NA-244;Marias Islands;50;;21.55;-106.46
+NA-245;Rocas Alijos Islands;50;;24.90;-115.72
+NA-246;Tamaulipas State group;50;;24.10;-97.42
+NA-247;Sint Maarten-s Coastal Islands;518;;18.04;-63.06
+NA-248;NWT - Nunavut -Melville Island- group;1;;76.58;-114.25
+NA-249;Puerto Rico-s Coastal Islands;202;;18.23;-66.58
+NA-250;Yakutat Borough group;6;;59.45;-140.91
+OC-001;Australia;150;;-24.92;133.42
+OC-002;Christmas Island;35;35;-10.46;105.66
+OC-003;Cocos -Keeling- Islands;38;38;-12.00;96.88
+OC-004;Lord Howe Island;147;147;-31.63;159.17
+OC-005;Norfolk Island;189;189;-29.07;167.94
+OC-006;Tasmania;150;;-42.67;146.38
+OC-007;Willis Islands;303;303;-16.21;150.02
+OC-008;Bismarck Archipelago;163;;-4.38;150.00
+OC-009;Palau Islands;22;;7.54;134.50
+OC-010;Pohnpei Islands;173;;6.50;157.75
+OC-011;Chuuk Islands;173;;7.25;152.08
+OC-012;Yap Islands;173,22;;9.54;138.13
+OC-013;Rarotonga Island;234;;-21.16;-159.79
+OC-014;Manihiki Atoll;191;;-10.25;-161.04
+OC-015;Tuvalu Islands;282;282;-8.09;178.00
+OC-016;Viti Levu and Vanua Levu group;176;;-17.46;178.76
+OC-017;Gilbert Islands;301;301;0.29;174.83
+OC-018;Banaba Island;490;490;-0.87;169.58
+OC-019;Hawaiian Islands;110;;20.63;-157.75
+OC-020;Kure Atoll;138;138;28.42;-178.33
+OC-021;Java Island;327;;-7.33;109.88
+OC-022;Bali Island;327;;-8.46;115.06
+OC-023;Johnston Atoll;123;123;16.74;-169.53
+OC-024;Kiritimati Island-Christmas Island;48;;1.85;-157.31
+OC-025;Admiralty Islands;163;;-2.42;147.00
+OC-026;Guam Island;103;103;13.44;144.79
+OC-027;Marquesas Islands;509;509;-9.17;-139.67
+OC-028;Ralik Chain;168;;8.16;167.38
+OC-029;Ratak Chain;168;;9.13;170.65
+OC-030;Midway Islands;174;174;28.21;-177.37
+OC-031;Nauru;157;157;-0.45;166.93
+OC-032;New Caledonia Island;162;;-21.48;165.71
+OC-033;Loyalty Islands;162;;-21.16;167.25
+OC-034;New Guinea -Papua New Guinea - Indonesia West Papua-;163,327,198;;-5.50;140.92
+OC-035;New Hebrides;158;;-17.45;168.36
+OC-036;North Island;170;;-38.01;175.60
+OC-037;Campbell Island;16;;-52.55;169.13
+OC-038;Chatham Islands;34;34;-44.00;-176.38
+OC-039;Kermadec Islands;133;133;-30.29;-178.38
+OC-040;Niue Island;188;188;-19.04;-169.83
+OC-041;Ninigo group;163;;-1.25;144.17
+OC-042;Luzon Island;375;;15.62;121.96
+OC-043;Phoenix Islands;31;;-3.75;-171.71
+OC-044;Pitcairn Island;172;;-24.48;-130.42
+OC-045;Tutuila Island;9;;-14.25;-170.67
+OC-046;Windward Islands;175;;-17.46;-149.29
+OC-047;Solomon Islands;185;;-8.84;159.42
+OC-048;Tokelau Islands;270;270;-9.00;-171.88
+OC-049;Tongatapu group;160;;-21.71;-175.54
+OC-050;Rurutu and Rimatara Islands;508,175;;-22.54;-152.04
+OC-051;Rapa and Marotiri Islands;508;;-27.75;-143.92
+OC-052;Duke of Gloucester Islands;175;;-20.25;-144.00
+OC-053;Wake Island;297;297;19.29;166.63
+OC-054;Wallis Islands;298;;-13.32;-176.17
+OC-055;French Frigate Shoals;110;;23.79;-166.25
+OC-056;Henderson Island;172;;-24.36;-128.32
+OC-057;Maupihaa group;175;;-16.30;-154.33
+OC-058;D-Entrecasteaux Reefs;162;;-18.25;163.08
+OC-059;Kosrae Island;173;;5.32;162.97
+OC-060;Rotuma Island;460;460;-12.50;177.04
+OC-062;Pukapuka Atoll;175;;-14.84;-138.83
+OC-063;Gambier Islands;175;;-23.17;-134.79
+OC-064;Vava-u group;160;;-18.52;-174.29
+OC-065;Reef Islands-Swallow Islands;507,185;;-10.25;165.99
+OC-066;Tuamotu Archipelago;175;;-18.63;-143.50
+OC-067;Leeward Islands;175;;-16.55;-151.58
+OC-068;Snares Islands;170;;-48.04;166.50
+OC-069;Lihir group;163;;-3.04;152.63
+OC-070;Seram group;327;;-3.25;128.44
+OC-071;Western Australia State -North Coast- West group;150;;-16.42;123.47
+OC-072;Mellish Reef;171;171;-17.44;155.86
+OC-073;Minami Torishima;177;177;24.29;153.97
+OC-074;Auckland Islands;16;;-50.70;166.13
+OC-075;Riau Islands;327;;0.84;104.16
+OC-076;Sula Islands;327;;-2.00;125.34
+OC-077;Manua Islands;9;;-14.25;-169.58
+OC-078;Ulithi Atoll;173;;9.92;140.04
+OC-079;Belep Islands;162;;-19.48;163.54
+OC-080;Suwarrow Atoll-Suvorov Atoll;191;;-13.30;-163.04
+OC-081;Jarvis Island;197;;-0.38;-160.03
+OC-082;Penrhyn Atoll-Tongareva Atoll;191;;-9.00;-158.00
+OC-083;Aitutaki group;234;;-19.54;-158.63
+OC-084;Tabuaeran and Teraina Islands-Fanning and Washington Islands;48;;4.29;-159.88
+OC-085;Palmyra Atoll;197,134;;6.17;-162.25
+OC-086;Northern Mariana Islands;166;166;17.34;145.48
+OC-087;Enewetak Atoll-Eniwetok Atoll;168;;11.50;162.25
+OC-088;Borneo -East Malaysia - Brunei - Indonesia Kalimantan-;46,345,327;;1.44;114.04
+OC-089;Baker and Howland Islands;20;20;0.50;-176.55
+OC-090;Calamian group;375;;12.05;120.13
+OC-091;Polillo Islands;375;;14.84;122.13
+OC-092;Babuyan Islands;375;;19.21;121.66
+OC-093;Batan Islands;375;;20.54;121.96
+OC-094;Disappointment Islands;175;;-14.06;-141.29
+OC-095;Lau group;176;;-18.89;-178.82
+OC-097;Samoa;190;190;-13.66;-172.04
+OC-098;Pukapuka Atoll-Danger Islands;191;;-11.22;-165.63
+OC-099;Tabar Islands;163;;-2.83;152.00
+OC-100;Nendo Island;507,185;;-10.75;165.96
+OC-101;Feni Islands;163;;-4.05;153.63
+OC-102;Tanga Islands;163;;-3.54;153.29
+OC-103;St Matthias group;163;;-1.50;149.75
+OC-104;Banks Islands;158;;-13.88;167.67
+OC-105;Cagayan de Sulu group;375;;7.42;118.54
+OC-106;Natuna Besar Islands;327;;4.17;107.95
+OC-107;Lingga Islands;327;;-0.24;104.54
+OC-108;Anambas Islands;327;;2.88;105.91
+OC-109;Natuna Selatan Islands-Subi Besar Islands;327;;2.79;108.38
+OC-110;Torres Islands;158;;-13.29;166.58
+OC-111;Shepherd Islands;158;;-16.99;168.50
+OC-112;Conway Reef;489;489;-21.73;174.63
+OC-113;Actaeon group;175;;-21.63;-136.06
+OC-114;Raivavae Island;508;;-23.87;-147.63
+OC-115;Trobriand Islands;163;;-8.59;150.75
+OC-116;D-Entrecasteaux Islands;163;;-9.62;150.75
+OC-117;Louisiade Archipelago;163;;-10.96;152.96
+OC-118;Hoorn Islands;298;;-14.30;-178.11
+OC-119;Jolo group;375;;5.72;121.28
+OC-120;Cuyo Islands;375;;11.08;120.95
+OC-121;Mamanuca group-Mamanutha;176;;-17.65;177.19
+OC-122;Tambelan Islands;327;;0.69;107.25
+OC-123;Niuafo-ou Island;160;;-15.58;-175.63
+OC-124;Palmerston Atoll;191;;-18.09;-163.13
+OC-125;Semirara Islands;375;;11.96;121.46
+OC-126;Lubang Islands;375;;13.78;120.23
+OC-127;Rennell Island;185;;-11.54;160.17
+OC-128;Palawan Island;375;;9.63;118.63
+OC-129;Visayan Islands;375;;10.88;123.84
+OC-130;Mindanao Island;375;;7.68;124.25
+OC-131;King George Islands;175;;-14.63;-145.47
+OC-132;Yap Centre group;173;;7.96;144.29
+OC-133;Sabah-s Coastal Islands;46;;5.81;117.22
+OC-134;South Island;170;;-43.59;170.40
+OC-135;North Solomon Islands;163,267;;-5.95;155.21
+OC-136;Victoria State Centre group;150;;-38.73;145.50
+OC-137;Queensland State -South Coast- South group;150;;-27.06;153.35
+OC-138;Queensland State -Torres Strait- group;150;;-10.02;143.00
+OC-139;South Australia State East Centre group;150;;-34.59;137.00
+OC-140;Western Australia State -N-W- Coast- West group;150;;-22.25;114.66
+OC-141;Northern Territory -Gulf of Carpentaria- North group;150;;-14.00;136.38
+OC-142;Queensland State -South Coast- Centre group;150;;-24.50;152.22
+OC-143;Sumatra Island;327;;-0.17;100.62
+OC-144;Bangka and Belitung Islands;327;;-2.33;106.91
+OC-145;Halmahera group;327;;0.83;127.88
+OC-146;Celebes -Sulawesi- Island;327;;-1.98;121.98
+OC-147;West Papua Coastal Islands North;327,184;;-1.80;137.50
+OC-148;Timor Island;327,511;;-9.36;125.38
+OC-149;New Georgia Islands;185;;-8.20;157.33
+OC-150;Tenggara Barat Islands;327;;-8.59;117.56
+OC-151;Tenggara Timur Islands;327;;-9.29;122.04
+OC-152;Tubuai Island;508;;-23.36;-149.45
+OC-153;Papua New Guinea-s Coastal Islands South;163;;-8.41;143.88
+OC-154;Western Australia State -North Coast- East group;150;;-14.41;127.44
+OC-155;West Chuuk group;173;;7.83;149.75
+OC-156;Yasawa group;176;;-17.00;177.25
+OC-157;Banda Islands;327;;-4.50;129.88
+OC-158;Florida Islands;185;;-9.04;160.22
+OC-159;Mangaia Island;234;;-21.91;-157.96
+OC-160;Queensland State -South Coast- North group;150;;-21.48;150.42
+OC-161;Nias and Batu Islands;327;;0.46;97.96
+OC-162;Shortland Islands;185;;-7.05;155.88
+OC-163;Vanikolo and Utupua Islands;507,185;;-11.41;166.68
+OC-164;Western Australia State -S-W- Coast- South group;150;;-32.75;115.27
+OC-165;Sarawak-s Coastal Islands;46;;3.29;112.58
+OC-166;Kalimantan-s Coastal Islands East;327;;-0.06;116.74
+OC-167;Kapingamarangi Atoll;173;;1.06;154.78
+OC-168;Russell Islands;185;;-9.07;159.00
+OC-169;Ha-apai group;160;;-20.09;-174.83
+OC-170;Western Australia State -South Coast- East Centre group;150;;-33.78;122.75
+OC-171;Queensland State -North Coast- South group;150;;-18.73;147.25
+OC-172;Queensland State -North Coast- Centre group;150;;-16.25;146.12
+OC-173;Northern Territory -Arafura Sea Coast- West group;150;;-13.09;130.33
+OC-174;Tawi Tawi group;375;;4.93;120.00
+OC-175;Sarangani Islands;375;;5.43;125.41
+OC-176;Chesterfield Islands;512,162;512;-20.16;158.67
+OC-177;Seribu Islands;327;;-5.63;106.63
+OC-178;Tikopia and Anuta Islands;507,185;;-12.00;169.50
+OC-179;Duff Islands;507,185;;-9.91;167.17
+OC-180;Ngulu Atoll;173;;8.50;137.50
+OC-181;Witu Islands;163;;-4.75;149.33
+OC-182;Ducie Island;513;513;-24.66;-124.80
+OC-183;Western Australia State -S-W- Coast- Centre group;150;;-29.25;114.70
+OC-184;Brunei-s Coastal Islands;345;;4.88;114.67
+OC-185;Northern Territory -Arafura Sea Coast- East group;150;;-12.00;135.88
+OC-186;Karimunjawa Islands;327;;-5.83;110.34
+OC-187;Queensland State -North Coast- North group;150;;-12.91;144.31
+OC-188;Pangutaran group;375;;6.03;120.33
+OC-189;Ringgold Islands;176;;-16.32;-179.46
+OC-190;Rose Atoll;9;;-14.50;-168.19
+OC-191;Niuatoputapu Island;160;;-15.90;-173.74
+OC-192;Ontong Java Atoll;185;;-5.33;159.42
+OC-193;Western Australia State -South Coast- West Centre group;150;;-34.38;119.75
+OC-194;New South Wales State North group;150;;-29.84;153.25
+OC-195;Furneaux group;150;;-39.94;147.63
+OC-196;Victoria State East group;150;;-38.02;148.46
+OC-197;Bawean Island;327;;-5.83;112.66
+OC-198;Northern Territory -Gulf of Carpentaria- South group;150;;-15.75;136.81
+OC-199;Western Australia State -N-W- Coast- Centre group;150;;-20.25;118.00
+OC-200;Swains Island;515;515;-11.05;-171.10
+OC-201;North Island-s Coastal Islands;170;;-37.88;175.38
+OC-202;Calagua Islands;375;;14.44;122.91
+OC-203;South Island-s Coastal Islands;170;;-43.98;170.44
+OC-204;Enggano Island;327;;-5.42;102.25
+OC-205;Woodlark group-Muyua group;163;;-9.17;152.63
+OC-206;Western Australia State -S-W- Coast- North group;150;;-25.75;113.59
+OC-207;Cagayan Islands;375;;9.21;120.54
+OC-208;Banggai Islands;327;;-1.71;123.42
+OC-209;Talaud Islands;327;;4.29;126.88
+OC-210;Sangihe Islands;327;;3.42;125.50
+OC-211;Houtman Abrolhos;150;;-28.63;113.85
+OC-212;New South Wales State Centre group;150;;-33.00;151.85
+OC-213;Togian Islands;327;;-0.34;122.09
+OC-214;Western Australia State -N-W- Coast- East group;150;;-18.14;121.47
+OC-215;Mentawai Islands;327;;-2.42;99.79
+OC-216;Ashmore and Cartier Islands;150;;-12.38;123.34
+OC-217;Kangean Islands;327;;-6.83;115.70
+OC-218;Matthew and Hunter Islands;162;;-22.37;171.71
+OC-219;Tukangbesi Islands- Wakatobi Islands;327;;-5.71;124.04
+OC-220;South Australia State West group;150;;-32.07;131.46
+OC-221;Kai Islands;327;;-5.58;132.54
+OC-222;Obi Islands;327;;-1.48;128.09
+OC-223;New South Wales State South group;150;;-36.00;150.39
+OC-224;Tanimbar Islands;327;;-7.50;131.31
+OC-225;Turtle Islands;375;;6.29;118.29
+OC-226;Mwokil and Pingelap Atolls-Mokil and Pingelap Atolls;173;;6.45;160.25
+OC-227;Queensland State -Gulf of Carpentaria- South group;150;;-16.98;139.50
+OC-228;South Australia State East group;150;;-36.80;139.74
+OC-229;Northern Territory -Arafura Sea Coast- Centre group;150;;-11.65;133.08
+OC-230;Rowley Shoals;150;;-17.35;119.21
+OC-231;Green Islands;163;;-4.46;154.13
+OC-232;East Timor-s Coastal Islands;511;;-8.79;125.75
+OC-233;Tasmania-s Coastal Islands;150;;-41.63;146.08
+OC-234;Browse Island;150;;-14.07;123.52
+OC-235;Mindanao-s Coastal Islands;375;;8.02;124.00
+OC-236;Celebes-s Coastal Islands;327;;-2.38;120.96
+OC-237;Java-s Coastal Islands;327;;-7.33;109.95
+OC-238;Pukarua and Reao Atolls;175;;-18.46;-136.70
+OC-239;West Papua Coastal Islands West;327;;-1.63;131.63
+OC-240;Papua New Guinea-s Coastal Islands East;163;;-8.38;149.13
+OC-241;Timor Barat-s Coastal Islands;327;;-10.04;123.88
+OC-242;Bonerate and Taka- Bonerate Islands;327;;-6.96;121.41
+OC-243;Western Australia State -South Coast- West group;150;;-34.75;116.63
+OC-244;Luzon-s Coastal Islands;375;;15.21;122.09
+OC-245;Sumatra-s Coastal Islands North;327;;3.05;99.42
+OC-246;Leti and Sermata Islands;327;;-8.21;128.29
+OC-247;Sabalana and Tengah Islands;327;;-7.04;118.20
+OC-248;Sonsorol Islands;22;;4.71;131.71
+OC-249;Aru Islands;327;;-6.21;134.50
+OC-250;Masalembu Islands;327;;-5.29;114.54
+OC-251;Victoria State West group;150;;-38.50;142.49
+OC-252;Kalimantan-s Coastal Islands West;327;;-0.71;111.20
+OC-253;Hall Islands;173;;8.58;151.83
+OC-254;Mortlock Islands;173;;5.56;153.50
+OC-255;Queensland State -Gulf of Carpentaria- North group;150;;-12.41;141.69
+OC-256;Kilinailau Islands-Tulun Islands;163;;-4.75;155.38
+OC-257;Nuguria Islands;163;;-3.29;154.60
+OC-258;Papua New Guinea-s Coastal Islands North;163;;-4.17;143.88
+OC-259;Nukuoro Atoll;173;;3.85;154.97
+OC-260;Oroluk Atoll;173;;7.54;155.30
+OC-261;South Australia State West Centre group;150;;-33.73;134.71
+OC-262;Sumatra-s Coastal Islands South;327;;-3.08;102.96
+OC-263;Taongi Atoll-Bokaak Atoll;168;;14.59;168.97
+OC-264;Maria Island;508;;-21.80;-154.69
+OC-265;Coral Sea Islands Territory South;150;;-22.00;154.63
+OC-266;Western Australia State -North Coast- Centre group;150;;-15.09;124.94
+OC-267;Coral Sea Islands Territory North;150;;-17.94;150.31
+OC-268;Laut Kecil Islands;327;;-4.75;115.75
+OC-269;Karimata Islands;327;;-1.59;108.88
+OC-270;Simeulue and Banyak Islands;327;;2.38;96.54
+OC-271;Babar Islands;327;;-7.89;129.79
+OC-272;Barat Daya Islands;327;;-6.80;128.04
+OC-273;Gorong and Watubela Islands;327;;-4.36;131.44
+OC-274;Lucipara and Penyu Islands;327;;-5.50;127.63
+OC-275;West Papua-s Coastal Islands South;327;;-6.47;137.50
+OC-276;Mapia Islands;327;;0.88;134.29
+OC-277;Sorol Atoll;173;;8.13;140.33
+OC-278;Ujelang Atoll;168;;9.91;160.83
+OC-279;Malden Island;48;;-4.00;-155.00
+OC-280;Starbuck Island;48;;-5.62;-155.92
+OC-281;Caroline Island-Millennium Island;48;;-10.00;-150.25
+OC-282;Vostok and Flint Islands;48;;-10.75;-152.08
+OC-283;Tauu Islands-Takuu Islands;163;;-4.79;157.04
+OC-284;Nukumanu Islands;163;;-4.54;159.42
+OC-285;Sikaiana Atoll-Stewart Islands;185;;-8.37;162.78
+OC-286;Antipodes Islands;16;;-49.66;178.79
+OC-287;Bounty Islands;16;;-47.76;179.05
+OC-288;Nihoa Island;110;;23.05;-161.94
+OC-289;Necker Island;110;;23.58;-164.70
+OC-290;Gardner Pinnacles;110;;25.00;-168.01
+OC-291;Laysan Island;110;;25.77;-171.75
+OC-292;Lisianski Island;110;;26.06;-173.97
+OC-293;Pearl and Hermes Atoll;110;;27.84;-175.88
+OC-294;Sandy Island;150;;-14.04;121.88
+OC-295;Sebatik Island;46,327;;4.14;117.78
+OC-296;Tobi and Helen Islands;22;;2.92;131.50
+OC-297;Morane Atoll;175;;-23.16;-137.13
+OC-298;Tatakoto Atoll;175;;-17.34;-138.38
+OC-299;Yap East group;173;;7.75;146.71
+OC-300;McKean and Nikumaroro Atolls;31;;-3.75;-173.92
+SA-001;Easter Island;47;;-27.13;-109.38
+SA-002;Falkland Islands;141;141;-52.00;-59.50
+SA-003;Fernando de Noronha Archipelago;56;;-3.83;-32.41
+SA-004;Galapagos Islands;71;71;0.08;-90.63
+SA-005;Juan Fernandez Archipelago -Robinson Crusoe Island-;125;;-33.67;-78.88
+SA-006;Bonaire Island-Remnant Leeward Netherlands Antilles;520,85;520;12.16;-68.30
+SA-007;Malpelo Island;161;161;3.99;-81.59
+SA-008;Tierra del Fuego;100,112;;-53.73;-68.59
+SA-009;Tobago;90;;11.25;-60.67
+SA-010;Trindade - Martin Vaz Islands;273;273;-20.51;-29.09
+SA-011;Trinidad;90;;10.46;-61.41
+SA-012;Nueva Esparta State group;148;;10.95;-64.09
+SA-013;San Felix - San Ambrosio Islands;217;217;-26.30;-80.04
+SA-014;St Peter - St Paul Rocks;253;253;0.94;-29.37
+SA-015;Los Monjes Archipelago;148;;12.46;-70.84
+SA-016;Maranhao State Centre group;108;;-2.52;-43.71
+SA-017;Cauca - Valle Department group;116;;3.34;-77.69
+SA-018;Los Lagos Region South group;112;;-42.30;-73.75
+SA-019;Abrolhos Archipelago;108;;-17.98;-38.66
+SA-020;French Guiana group;63;;4.96;-52.81
+SA-021;Buenos Aires -Bahia Blanca- Province group;100;;-39.14;-61.70
+SA-022;Buenos Aires -Bahia Anegada- Province group;100;;-40.27;-62.40
+SA-023;Bahia State North group;108;;-12.36;-38.08
+SA-024;Sao Paulo State West group;108;;-24.85;-47.52
+SA-025;Piaui State group;108;;-2.83;-41.60
+SA-026;Santa Catarina State Centre group;108;;-27.66;-48.47
+SA-027;Santa Catarina State North group;108;;-26.66;-48.49
+SA-028;Sao Paulo State East group;108;;-23.68;-45.11
+SA-029;Rio de Janeiro State West group;108;;-23.17;-44.14
+SA-030;San Jose - Montevideo - Canelones Dept group;144;;-34.73;-56.27
+SA-031;Wollaston - Hermite Islands;112;;-55.67;-67.30
+SA-032;Ultima Esperanza Province North group;112;;-50.12;-74.71
+SA-033;Manabi Province group;120;;-0.66;-80.58
+SA-034;Santa Elena - Guayas - El Oro Province group;120;;-2.54;-80.37
+SA-035;Los Roques Islands;148;;11.84;-66.75
+SA-036;Aruba Island;91;91;12.54;-69.97
+SA-037;Blanquilla group;148;;11.84;-64.50
+SA-038;Atol Das Rocas;56;;-3.83;-33.84
+SA-039;Maldonado - Rocha Department group;144;;-34.42;-54.38
+SA-040;Bolivar - Atlantico Department group;116;;10.63;-75.33
+SA-041;Maranhao State West group;108;;-2.02;-45.23
+SA-042;Para State West group;108;;0.05;-50.63
+SA-043;Aisen Region North group;112;;-44.34;-74.00
+SA-044;La Tortuga;148;;10.96;-65.29
+SA-045;Amapa State group;108;;1.98;-50.72
+SA-046;Pernambuco State group;108;;-8.18;-34.85
+SA-047;Parana State group;108;;-25.64;-48.35
+SA-048;Sucre State East group;148;;10.48;-62.79
+SA-049;Tierra del Fuego-s Coastal Islands;100;;-53.86;-66.08
+SA-050;Antartica Chilena Province group;112;;-55.00;-69.29
+SA-051;Las Aves Islands;148;;12.00;-67.58
+SA-052;Lima Department group;136;;-11.96;-77.06
+SA-053;Aisen Region South group;112;;-47.75;-74.66
+SA-054;Orchila Island;148;;11.84;-66.13
+SA-055;Buenos Aires -Delta del Parana- Prov group;100;;-34.21;-58.38
+SA-056;Esmeraldas Province group;120;;0.91;-79.47
+SA-057;Colonia Department group;144;;-34.21;-57.78
+SA-058;Carabobo - Aragua - DF -Miranda State group;148;;10.51;-66.84
+SA-059;Los Testigos group;148;;11.34;-63.37
+SA-060;Para State East group;108;;-0.82;-47.65
+SA-061;La Araucania Reg - Los Lagos Reg North group;112;;-39.66;-73.66
+SA-062;Bahia State South group;108;;-17.16;-39.24
+SA-063;Monagas - Delta Amacuro State group;148;;9.29;-61.20
+SA-064;Aisen Region Centre group;112;;-45.84;-74.54
+SA-065;Chubut Province South group;100;;-45.00;-66.31
+SA-066;Zulia State group;148;;11.32;-71.59
+SA-067;Espirito Santo State group;108;;-19.81;-40.29
+SA-068;Guyana group;129;;7.13;-58.50
+SA-069;Antofagasta Region group;112;;-23.77;-70.45
+SA-070;Bio-Bio Region group;112;;-37.22;-73.33
+SA-071;Sao Paulo State Centre group;108;;-24.14;-46.25
+SA-072;Maranhao State East group;108;;-2.64;-42.45
+SA-073;Ica Department group;136;;-14.36;-75.63
+SA-074;Ancash Department group;136;;-9.80;-78.34
+SA-075;La Libertad Department group;136;;-8.07;-79.21
+SA-076;Tumbes - Piura - Lambayeque Department group;136;;-5.29;-80.58
+SA-077;Rio de Janeiro State East group;108;;-22.16;-41.56
+SA-078;Cordoba - Sucre Department group;116;;9.50;-76.00
+SA-079;Rio de Janeiro State Centre group;108;;-23.05;-42.87
+SA-080;Bahia State Centre group;108;;-14.63;-38.90
+SA-081;Narino Department group;116;;2.10;-78.53
+SA-082;Magdalena - Guajira Department group;116;;11.71;-72.91
+SA-083;Salas y Gomez Island;47;;-26.47;-105.36
+SA-084;Choco Department South group;116;;5.63;-77.58
+SA-085;Atacama Region group;112;;-27.60;-71.18
+SA-086;Coquimbo - Valparaiso Region group;112;;-31.48;-71.60
+SA-087;Santa Cruz Province North group;100;;-47.50;-66.58
+SA-088;Santa Catarina State South group;108;;-28.65;-49.14
+SA-089;Falcon State group;148;;11.41;-69.69
+SA-090;Anzoategui State - Sucre State west group;148;;10.39;-64.59
+SA-091;Magallanes Province group;112;;-53.56;-72.59
+SA-092;Suriname group;140;;5.82;-55.58
+SA-093;Choco Department North - Antioquia Department group;116;;8.41;-76.90
+SA-094;Ultima Esperanza Province South group;112;;-52.23;-74.45
+SA-095;O-Higgins - Maule region group;112;;-34.94;-72.35
+SA-096;Chubut Province North group;100;;-43.00;-64.34
+SA-097;Diego Ramirez Islands;112;;-56.50;-68.75
+SA-098;Arequipa - Moquegua - Tacna Department group;136;;-16.89;-72.75
+SA-099;Curacao Island;517;517;12.21;-68.88
+SA-100;Arica y Parinacota-Tarapaca Region group;112;;-19.91;-70.23
+SA-101;Juan Fernandez Archipelago -Alejandro Selkirk Island-;125;;-33.76;-80.80
